@@ -60,6 +60,10 @@ Na visualização do terminal, os símbolos representam:
 
 ```text
 Projeto_AStar_Semana4/
+├── imagens/
+│   ├── execucao-caminho-encontrado.png
+│   ├── execucao-sem-caminho.png
+│   └── testes-14-aprovados.png
 ├── src/
 │   ├── __init__.py
 │   ├── __main__.py
