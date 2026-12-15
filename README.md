@@ -1,8 +1,6 @@
 # Sistema Inteligente de Navegação em Labirintos usando A*
 
-## Observação sobre os prints
 
-Os prints extraídos do documento Word estão na pasta `imagens/`. Confira a ordem e ajuste os links caso queira identificar cada demonstração.
 
 Sistema Inteligente de Navegação em Labirintos usando A*
 
